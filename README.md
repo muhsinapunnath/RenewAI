@@ -4,7 +4,6 @@
 
 RenewAI helps you decide whether to **Renew, Cancel or Pause** a subscription. Most trackers stop at reminders and spending charts. RenewAI looks at cost, usage and renewal timing, then gives a recommendation with reasons.
 
-> **Project status:** working prototype. It has only had informal manual testing, so no accuracy, usability or savings figures are claimed.
 
 ## Features
 
